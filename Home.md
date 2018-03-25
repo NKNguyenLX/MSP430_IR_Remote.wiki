@@ -19,7 +19,7 @@ The message bits are depended on the producer (LG, Panasonic, Samsung, etc) but 
 
 _Transmission process:_
 
-<img src="https://github.com/NKNguyenLX/MSP430_IR_Remote/blob/master/images/ir_remote_7.png" width="500">
+<img src="https://github.com/NKNguyenLX/MSP430_IR_Remote/blob/master/images/ir_remote_7.png" width="700">
 
 The two periods (9ms, 4.5ms) are the Start bits. The following periods are the information it contain: Address, Address Inverse, Command, Command Inverse. The End bit is the final pulse (VCC).
 
@@ -31,7 +31,7 @@ Now, have a closer look into the Data:
 
 _Repeat code:_
 
-<img src="https://github.com/NKNguyenLX/MSP430_IR_Remote/blob/master/images/ir_remote_6.png" width="500">
+<img src="https://github.com/NKNguyenLX/MSP430_IR_Remote/blob/master/images/ir_remote_6.png" width="700">
 
 If the key on the remote controller is kept depressed, a repeat code will be issued, typically around 40ms after the pulse burst that signified the end of the message. A repeat code will continue to be sent out at 108ms intervals, until the key is finally released. _However, in other protocols, the whole initial message may be repeated_.
 
@@ -56,7 +56,7 @@ Different producers will have different protocols but the frame remain the same 
 
 ## **Hardware**
 
-**Hardware selection: **
+**Hardware selection:**
 
 -	Resistor: 33 ohm – 0.5W  
 
