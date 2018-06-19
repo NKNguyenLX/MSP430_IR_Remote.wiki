@@ -9,7 +9,7 @@ Infrared control is a way that you can control your everyday electronic devices 
 
 ## **A brief about the theory**
 
-So you know what is sent between the two LEDs but the important question is How the information is sent?
+So you know what is sent between the two LEDs but the important question is "How the information is sent?"
 
 The message bits are depended on the producer (LG, Panasonic, Samsung, etc) but it usually has three parts: Start bits, Data, End bits. When there is no message it stays in IDLE state (VCC). For easier understanding, I will divide into two parts (receive and transmission) and use NEC protocol to demonstrate how information is received.
 
