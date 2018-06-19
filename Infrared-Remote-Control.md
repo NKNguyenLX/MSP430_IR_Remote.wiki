@@ -87,7 +87,7 @@ Different producers will have different protocols but the frame remain the same 
 
 -	Timer’s Outmode function is initialized to generate PWM carrier wave at 38KHz to transmits the message.
 
-For deeper understanding the code, you can try to debug or visit [this](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html)
+For deeper understanding about the code, visit [this](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html)
 
 ## **References**
 
