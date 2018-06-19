@@ -5,7 +5,7 @@ This document is written for those who are new to infrared transmission. Special
 
 <img src="https://github.com/NKNguyenLX/MSP430_IR_Remote/blob/master/images/ir_remote_1.jpg" width="500">
 
-Infrared control is way that you can control your everyday electronic devices such as: TV, air conditioner, projector, etc using infrared light. IRC has two LEDs, one emit infrared light while the other receive light from another source.  The information sent or received by infrared LEDs is in HEX form and encoded by the length of high volt level (VCC or mark) or low volt level (GND or space).
+Infrared control is a way that you can control your everyday electronic devices such as: TV, air conditioner, projector, etc, using infrared light. IRC has two LEDs, one emit infrared light while the other receive infrared light from another sources (include the one that emitting).  The information sent or received by infrared LEDs is in HEX form and encoded by the length of high volt level (VCC or mark) or low volt level (GND or space).
 
 ## **A brief about the theory**
 
