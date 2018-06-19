@@ -5,7 +5,7 @@ This document is written for those who are new to infrared transmission. Special
 
 <img src="https://github.com/NKNguyenLX/MSP430_IR_Remote/blob/master/images/ir_remote_1.jpg" width="500">
 
-Infrared control is a way that you can control your everyday electronic devices such as: TV, air conditioner, projector, etc, using infrared light. IRC has two LEDs, one emit infrared light while the other receive infrared light from another sources (include the one that emitting).  The information sent or received by infrared LEDs is in HEX form and encoded by the length of high volt level (VCC or mark) or low volt level (GND or space).
+Infrared control is a way that you can control your everyday electronic devices such as: TV, air conditioner, projector, etc, using infrared light. IRC has two LEDs, one emit infrared light while the other receive infrared light from many sources (include the one that emitting).  The information send or received by infrared LEDs is in HEX form and encoded by the length of high volt level (VCC or mark) and low volt level (GND or space).
 
 ## **A brief about the theory**
 
@@ -31,14 +31,14 @@ _Repeat code:_
 
 <img src="https://github.com/NKNguyenLX/MSP430_IR_Remote/blob/master/images/ir_remote_6.png" width="700">
 
-If the key on the remote controller is kept depressed, a repeat code will be issued, typically around 40ms after the pulse burst that signified the end of the message. A repeat code will continue to be sent out at 108ms intervals, until the key is finally released. _However, in other protocols, the whole initial message may be repeated_.
+If the key on the remote controller is kept depressed, a repeat code will be issued, typically around 40ms after the pulse burst that signified the end of the message. A repeat code will continue to be sent out at 108ms intervals, until the key is finally released. _However, in other protocols, the whole initial message will be repeated_.
 
 
 _Receiving process:_
 
 For consistent we assume mark and space are high and low period of receiver.
 
-The receiving process is quite similar to the transmission with: Start bits, Data, End bits and the duration of each mark and space are the same. But to avoid interference of infrared light from the environment, we transmit the space by a carrier wave with a frequency of 38KHz. Which meant no transmission for mark and 38KHz wave (with total length equal space length) for space (Receiver is in IDLE state, which mean mark and turn into space when receive carrier wave).
+The receiving process is quite similar to the transmission with: Start bits, Data, End bits and the duration of each mark and space are the same. To avoid interference of infrared light from the environment, we transmit the space by a carrier wave with a frequency of 38KHz. Which meant no transmission for mark and 38KHz wave for space (with total length equal space length). Noticed that, receiver is in IDLE state, which mean mark and turn into space when receive carrier wave.
 
 **In summary**
 
